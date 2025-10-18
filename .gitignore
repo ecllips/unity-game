@@ -1,0 +1,38 @@
+# ========== Unity ==========
+
+# Игнорируем папки библиотеки и временные файлы
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Кеши и настройки IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Игнорируем файлы билда и кэша Unity
+ExportedObj/
+.expo/
+.expo-shared/
+
+# macOS
+.DS_Store
+
+Assets/UnusedAssets/
